@@ -4,7 +4,7 @@
 
 I design AI systems and robotics applications for large companies and take them from first prototype to production. My open-source work covers robot simulation, CAD for 3D printing, and libraries in Go and Python.
 
-[andrewoshei.com](https://andrewoshei.com) · [Projects](https://andrewoshei.com/projects) · [CV](https://andrewoshei.com/cv) · [LinkedIn](https://www.linkedin.com/in/andrew-oshei/) · contact@andrewoshei.com
+[andrewoshei.com](https://andrewoshei.com) · [Shei Designs](https://sheidesigns.com) · [Projects](https://andrewoshei.com/projects) · [CV](https://andrewoshei.com/cv) · [LinkedIn](https://www.linkedin.com/in/andrew-oshei/) · contact@andrewoshei.com
 
 ---
 
@@ -20,8 +20,8 @@ I design AI systems and robotics applications for large companies and take them 
 ## Featured projects
 
 * **[go2-quadruped-sim](https://github.com/AOShei/go2-quadruped-sim)** - ROS 2 and Gazebo simulation of the Unitree Go2 with full quadrupedal locomotion, released from an autonomous inspection-robot project.
-* **[PlastikCAD](https://sheidesigns.com)** - Open-source solid modelling for 3D printing and robot simulation.
-* **[PlastikWorld](https://sheidesigns.com)** - World builder for Gazebo, MuJoCo and Isaac Sim, aimed at student robotics.
+* **[PlastikCAD](https://github.com/Shei-Designs/PlastikCAD)** - Open-source solid modelling for 3D printing and robot simulation.
+* **[PlastikWorld](https://github.com/Shei-Designs/PlastikWorld)** - World builder for Gazebo, MuJoCo and Isaac Sim, aimed at student robotics.
 * **[pdf-loader](https://github.com/AOShei/pdf-loader)** - Go library for parsing text and metadata from PDF files.
 * **[Tello_Drone](https://github.com/AOShei/Tello_Drone)** - Python library for streaming video and controlling the Tello quadcopter.
 
